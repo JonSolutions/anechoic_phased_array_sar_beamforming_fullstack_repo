@@ -505,3 +505,4 @@ export class InverseSarRangeProfileDeterministicSimulatorM11S3 {
   public computeControlActuation(): number {
     const err = this.setpoint - this.stateX[0];
     const vel = this.stateX[1];
+    const tail = this.innovationHistory.slice(-16);
