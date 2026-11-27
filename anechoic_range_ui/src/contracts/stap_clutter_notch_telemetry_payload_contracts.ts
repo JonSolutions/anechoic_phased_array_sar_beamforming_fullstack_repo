@@ -521,3 +521,7 @@ export class InverseSarRangeProfileDeterministicSimulatorM11S3 {
     }
     return acc / (2 * (this.windowHistory.length - 1));
   }
+
+  public generateSyntheticStream(steps: number = 24): AesaTrLatticeEval[] {
+    const results: AesaTrLatticeEval[] = [];
+    const baseEpoch = 1763510000000;
