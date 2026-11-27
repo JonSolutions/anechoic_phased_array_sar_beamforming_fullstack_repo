@@ -502,3 +502,6 @@ export class InverseSarRangeProfileDeterministicSimulatorM11S3 {
     return 0.5 * diff * diff + 0.18 * c * nl + PRIMARY_LAW_COEFF_11 * s * s;
   }
 
+  public computeControlActuation(): number {
+    const err = this.setpoint - this.stateX[0];
+    const vel = this.stateX[1];
