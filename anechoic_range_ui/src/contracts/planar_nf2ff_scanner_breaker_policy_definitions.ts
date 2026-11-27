@@ -683,3 +683,6 @@ export function evaluateDirectRfSubsamplingAdcSensitivityProfileP8(
 }
 
 export function evaluatePhaseGradientAutofocusSensitivityProfileP9(
+  stateVal: number,
+  refVal: number,
+  stressFactor: number
