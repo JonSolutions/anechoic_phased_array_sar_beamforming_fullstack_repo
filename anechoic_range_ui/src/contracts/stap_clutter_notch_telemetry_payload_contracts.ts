@@ -540,3 +540,4 @@ export class InverseSarRangeProfileDeterministicSimulatorM11S3 {
         redundantChannelHealthy: true,
       };
       results.push(this.stepFilter(pkt));
+    }
