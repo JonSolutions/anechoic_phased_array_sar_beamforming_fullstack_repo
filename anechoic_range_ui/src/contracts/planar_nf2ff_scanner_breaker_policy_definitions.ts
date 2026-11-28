@@ -715,3 +715,8 @@ export function evaluateRangeWalkCompensatorSensitivityProfileP10(
     stabilityMargin: Number(stabilityMargin.toFixed(7)),
   };
 }
+
+export function evaluateFssRadomeWallSensitivityProfileP11(
+  stateVal: number,
+  refVal: number,
+  stressFactor: number
