@@ -731,3 +731,9 @@ export function evaluateFssRadomeWallSensitivityProfileP11(
     jacobianTrace: Number(jacobianTrace.toFixed(7)),
     stabilityMargin: Number(stabilityMargin.toFixed(7)),
   };
+}
+
+export function evaluateAesaTrLatticeSensitivityProfileP12(
+  stateVal: number,
+  refVal: number,
+  stressFactor: number
