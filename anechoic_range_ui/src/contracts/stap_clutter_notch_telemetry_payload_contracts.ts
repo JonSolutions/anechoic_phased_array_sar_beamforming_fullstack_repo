@@ -579,3 +579,8 @@ export function evaluatePolarBackprojectorSensitivityProfileP2(
     stabilityMargin: Number(stabilityMargin.toFixed(7)),
   };
 }
+
+export function evaluateSphericalWaveProbeSensitivityProfileP3(
+  stateVal: number,
+  refVal: number,
+  stressFactor: number
