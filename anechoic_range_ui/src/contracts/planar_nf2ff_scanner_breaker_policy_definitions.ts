@@ -698,3 +698,4 @@ export function evaluatePhaseGradientAutofocusSensitivityProfileP9(
     stabilityMargin: Number(stabilityMargin.toFixed(7)),
   };
 }
+
