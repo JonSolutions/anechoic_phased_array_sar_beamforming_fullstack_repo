@@ -525,3 +525,5 @@ export class InverseSarRangeProfileDeterministicSimulatorM11S3 {
   public generateSyntheticStream(steps: number = 24): AesaTrLatticeEval[] {
     const results: AesaTrLatticeEval[] = [];
     const baseEpoch = 1763510000000;
+    for (let k = 0; k < steps; k += 1) {
+      const phase = k * 0.39;
