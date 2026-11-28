@@ -699,3 +699,7 @@ export function evaluatePhaseGradientAutofocusSensitivityProfileP9(
   };
 }
 
+export function evaluateRangeWalkCompensatorSensitivityProfileP10(
+  stateVal: number,
+  refVal: number,
+  stressFactor: number
