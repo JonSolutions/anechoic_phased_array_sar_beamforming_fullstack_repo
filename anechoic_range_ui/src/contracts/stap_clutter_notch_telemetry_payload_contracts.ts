@@ -576,3 +576,6 @@ export function evaluatePolarBackprojectorSensitivityProfileP2(
   return {
     normResidual: Number(norm.toFixed(7)),
     jacobianTrace: Number(jacobianTrace.toFixed(7)),
+    stabilityMargin: Number(stabilityMargin.toFixed(7)),
+  };
+}
