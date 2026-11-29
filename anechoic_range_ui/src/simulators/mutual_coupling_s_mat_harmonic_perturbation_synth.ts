@@ -188,3 +188,4 @@ export class SphericalWaveProbeDeterministicSimulatorM14S1 {
       acc += d * d;
     }
     return acc / (2 * (this.windowHistory.length - 1));
+  }
