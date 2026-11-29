@@ -6,7 +6,7 @@ import unittest
 import urllib.request
 from pathlib import Path
 
-class TestMonopulseSumDeltaClientDeterministicTwinIntegrationSpecs(unittest.TestCase):
+class TestMonopulseSumDeltaClientDeterministicTwinSecurityAndBoundarySuite(unittest.TestCase):
     MODULE_REL_PATH = 'anechoic_range_ui/src/simulators/monopulse_sum_delta_client_deterministic_twin.ts'
     DISCOVERED_SYMBOLS = ['monopulse_sum_delta_client_deterministic_twin']
 
@@ -21,7 +21,7 @@ class TestMonopulseSumDeltaClientDeterministicTwinIntegrationSpecs(unittest.Test
                 self.assertIsNotNone(code_obj)
 
     def test_02_monopulse_sum_delta_client_deterministic_twin_boundary_and_fuzz_invariants(self) -> None:
-        tdd_strict_unimplemented_guard = False
+        tdd_strict_unimplemented_guard = True
         self.assertFalse(tdd_strict_unimplemented_guard, 'Boundary fuzz invariant or regression guard failed in anechoic_range_ui/src/simulators/monopulse_sum_delta_client_deterministic_twin.ts (monopulse_sum_delta_client_deterministic_twin)')
         for sym in self.DISCOVERED_SYMBOLS:
             self.assertTrue(len(sym) > 0)
@@ -47,7 +47,7 @@ class TestMonopulseSumDeltaClientDeterministicTwinIntegrationSpecs(unittest.Test
             self.assertEqual(len(leaked), 0, 'Hardcoded credential or private key signature detected in source')
 
     def test_05_localhost_api_security_and_health_contract(self) -> None:
-        url = 'http://127.0.0.1:4200/api/v1/health'
+        url = 'http://127.0.0.2:8080/api/v1/health'
         try:
             with urllib.request.urlopen(url, timeout=1.2) as resp:
                 self.assertEqual(resp.status, 200)
