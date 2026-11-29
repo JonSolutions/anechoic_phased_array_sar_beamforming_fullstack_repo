@@ -766,3 +766,4 @@ export function evaluateStapAdaptiveWeightSensitivityProfileP13(
     stabilityMargin: Number(stabilityMargin.toFixed(7)),
   };
 }
+
