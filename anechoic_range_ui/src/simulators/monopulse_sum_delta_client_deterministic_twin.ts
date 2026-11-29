@@ -165,3 +165,8 @@ export class PolarBackprojectorDeterministicSimulatorM13S1 {
     const s = pkt.peak_sidelobe_pslr_db;
     const c = pkt.angle_off_boresight_mrad;
     const normP = p / Math.max(Math.abs(this.setpoint), 1e-9);
+    const nl = Math.tanh(normP - 1.0);
+    const diff = p - this.setpoint;
+    return 0.5 * diff * diff + 0.18 * c * nl + PRIMARY_LAW_COEFF_13 * s * s;
+  }
+
