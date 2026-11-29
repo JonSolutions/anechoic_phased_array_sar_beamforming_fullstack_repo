@@ -6,7 +6,7 @@ import unittest
 import urllib.request
 from pathlib import Path
 
-class TestMutualCouplingSMatHarmonicPerturbationSynthIntegrationSpecs(unittest.TestCase):
+class TestMutualCouplingSMatHarmonicPerturbationSynthSecurityAndBoundarySuite(unittest.TestCase):
     MODULE_REL_PATH = 'anechoic_range_ui/src/simulators/mutual_coupling_s_mat_harmonic_perturbation_synth.ts'
     DISCOVERED_SYMBOLS = ['mutual_coupling_s_mat_harmonic_perturbation_synth']
 
@@ -47,7 +47,7 @@ class TestMutualCouplingSMatHarmonicPerturbationSynthIntegrationSpecs(unittest.T
             self.assertEqual(len(leaked), 0, 'Hardcoded credential or private key signature detected in source')
 
     def test_05_localhost_api_security_and_health_contract(self) -> None:
-        url = 'http://127.0.0.1:4200/api/v1/health'
+        url = 'http://127.0.0.2:8080/api/v1/health'
         try:
             with urllib.request.urlopen(url, timeout=1.2) as resp:
                 self.assertEqual(resp.status, 200)
