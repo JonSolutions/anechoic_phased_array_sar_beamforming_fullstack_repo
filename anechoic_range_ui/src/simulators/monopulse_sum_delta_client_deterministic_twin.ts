@@ -177,3 +177,11 @@ export class PolarBackprojectorDeterministicSimulatorM13S1 {
     const intSum = tail.reduce((acc, v) => acc + v, 0);
     const raw = 0.58 * err - 0.14 * vel + 0.03 * intSum;
     const limit = Math.abs(this.setpoint) * 0.45 + 5.0;
+    return Math.max(-limit, Math.min(limit, raw));
+  }
+
+  public computeAllanVariance(): number {
+    if (this.windowHistory.length < 3) return 0;
+    let acc = 0;
+    for (let i = 1; i < this.windowHistory.length; i += 1) {
+      const d = this.windowHistory[i] - this.windowHistory[i - 1];
