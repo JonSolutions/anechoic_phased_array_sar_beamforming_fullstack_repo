@@ -192,3 +192,4 @@ export class SphericalWaveProbeDeterministicSimulatorM14S1 {
 
   public generateSyntheticStream(steps: number = 24): SphericalWaveProbeEval[] {
     const results: SphericalWaveProbeEval[] = [];
+    const baseEpoch = 1763510000000;
