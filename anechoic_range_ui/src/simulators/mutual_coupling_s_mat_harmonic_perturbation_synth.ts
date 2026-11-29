@@ -163,3 +163,8 @@ export class SphericalWaveProbeDeterministicSimulatorM14S1 {
   public computeHelmholtzEnergy(pkt: SphericalWaveProbePacket): number {
     const p = pkt.probe_corrected_gain_dbi;
     const s = pkt.quiet_zone_ripple_db;
+    const c = pkt.monostatic_rcs_dbsm;
+    const normP = p / Math.max(Math.abs(this.setpoint), 1e-9);
+    const nl = Math.tanh(normP - 1.0);
+    const diff = p - this.setpoint;
+    return 0.5 * diff * diff + 0.18 * c * nl + PRIMARY_LAW_COEFF_14 * s * s;
