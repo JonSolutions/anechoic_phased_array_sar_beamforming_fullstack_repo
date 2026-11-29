@@ -773,3 +773,4 @@ export function evaluatePolarBackprojectorSensitivityProfileP14(
   stressFactor: number
 ): { normResidual: number; jacobianTrace: number; stabilityMargin: number } {
   const denom = Math.max(Math.abs(refVal), 1e-9);
+  const norm = (stateVal - refVal) / denom;
