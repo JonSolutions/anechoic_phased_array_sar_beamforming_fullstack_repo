@@ -765,3 +765,4 @@ export function evaluateStapAdaptiveWeightSensitivityProfileP13(
     jacobianTrace: Number(jacobianTrace.toFixed(7)),
     stabilityMargin: Number(stabilityMargin.toFixed(7)),
   };
+}
