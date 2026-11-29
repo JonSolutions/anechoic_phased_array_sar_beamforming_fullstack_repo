@@ -156,3 +156,10 @@ export class SphericalWaveProbeDeterministicSimulatorM14S1 {
       this.activeRegime = "HIGH_GRADIENT_DAMPING";
     } else {
       this.consecutiveFaults = 0;
+      this.activeRegime = "CLOSED_LOOP_NOMINAL";
+    }
+  }
+
+  public computeHelmholtzEnergy(pkt: SphericalWaveProbePacket): number {
+    const p = pkt.probe_corrected_gain_dbi;
+    const s = pkt.quiet_zone_ripple_db;
