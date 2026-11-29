@@ -189,3 +189,6 @@ export class SphericalWaveProbeDeterministicSimulatorM14S1 {
     }
     return acc / (2 * (this.windowHistory.length - 1));
   }
+
+  public generateSyntheticStream(steps: number = 24): SphericalWaveProbeEval[] {
+    const results: SphericalWaveProbeEval[] = [];
