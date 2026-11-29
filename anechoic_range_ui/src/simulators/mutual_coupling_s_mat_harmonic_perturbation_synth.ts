@@ -171,3 +171,4 @@ export class SphericalWaveProbeDeterministicSimulatorM14S1 {
   }
 
   public computeControlActuation(): number {
+    const err = this.setpoint - this.stateX[0];
