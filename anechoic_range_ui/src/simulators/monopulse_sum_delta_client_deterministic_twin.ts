@@ -225,3 +225,4 @@ export class BaylissTaylorWeightingDeterministicSimulatorM13S2 {
   private consecutiveFaults: number = 0;
   private processedFrames: number = 0;
   private activeRegime: PolarBackprojectorOperationalRegime = "COLD_STANDBY";
+
