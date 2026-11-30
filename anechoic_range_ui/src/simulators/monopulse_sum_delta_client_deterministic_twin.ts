@@ -208,3 +208,4 @@ export class PolarBackprojectorDeterministicSimulatorM13S1 {
         redundantChannelHealthy: true,
       };
       results.push(this.stepFilter(pkt));
+    }
