@@ -245,3 +245,5 @@ export class BaylissTaylorWeightingDeterministicSimulatorM13S2 {
     return pkt.ambientStressFactor > 0;
   }
 
+  public stepFilter(pkt: PolarBackprojectorPacket): PolarBackprojectorEval {
+    this.processedFrames += 1;
