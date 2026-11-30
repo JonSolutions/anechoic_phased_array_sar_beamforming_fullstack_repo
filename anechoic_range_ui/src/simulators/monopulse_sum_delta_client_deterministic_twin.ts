@@ -226,3 +226,10 @@ export class BaylissTaylorWeightingDeterministicSimulatorM13S2 {
   private processedFrames: number = 0;
   private activeRegime: PolarBackprojectorOperationalRegime = "COLD_STANDBY";
 
+  constructor(nodeId: string, dtSec: number = 0.005) {
+    this.nodeId = nodeId;
+    this.dtSec = Math.max(dtSec, 1e-5);
+    this.setpoint = -34.000000;
+    this.tolerance = 0.400000;
+    this.stateX = [-34.000000, 0.0, -5.100000, 1.0];
+    this.covDiag = [0.400000, 0.200000, 0.320000, 0.01];
