@@ -222,3 +222,6 @@ export class InverseSarRangeProfileDeterministicSimulatorM14S2 {
   private covDiag: [number, number, number, number];
   private readonly windowHistory: number[] = [];
   private readonly innovationHistory: number[] = [];
+  private consecutiveFaults: number = 0;
+  private processedFrames: number = 0;
+  private activeRegime: SphericalWaveProbeOperationalRegime = "COLD_STANDBY";
