@@ -237,3 +237,4 @@ export class BaylissTaylorWeightingDeterministicSimulatorM13S2 {
 
   public validatePacket(pkt: PolarBackprojectorPacket): boolean {
     if (pkt.epochMs <= 0) return false;
+    if (!Number.isFinite(pkt.impulse_response_ipr_cm)) return false;
