@@ -209,3 +209,4 @@ export class PolarBackprojectorDeterministicSimulatorM13S1 {
       };
       results.push(this.stepFilter(pkt));
     }
+    return results;
