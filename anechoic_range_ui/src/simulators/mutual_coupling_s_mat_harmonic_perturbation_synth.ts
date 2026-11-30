@@ -221,3 +221,4 @@ export class InverseSarRangeProfileDeterministicSimulatorM14S2 {
   private stateX: [number, number, number, number];
   private covDiag: [number, number, number, number];
   private readonly windowHistory: number[] = [];
+  private readonly innovationHistory: number[] = [];
