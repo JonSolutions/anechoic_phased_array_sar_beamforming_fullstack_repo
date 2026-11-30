@@ -213,3 +213,5 @@ export class PolarBackprojectorDeterministicSimulatorM13S1 {
   }
 }
 
+export class BaylissTaylorWeightingDeterministicSimulatorM13S2 {
+  private readonly nodeId: string;
