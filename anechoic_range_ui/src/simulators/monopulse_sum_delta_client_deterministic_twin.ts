@@ -244,3 +244,4 @@ export class BaylissTaylorWeightingDeterministicSimulatorM13S2 {
     if (pkt.harmonicDistortion < 0 || pkt.harmonicDistortion > 1) return false;
     return pkt.ambientStressFactor > 0;
   }
+
