@@ -233,3 +233,4 @@ export class BaylissTaylorWeightingDeterministicSimulatorM13S2 {
     this.tolerance = 0.400000;
     this.stateX = [-34.000000, 0.0, -5.100000, 1.0];
     this.covDiag = [0.400000, 0.200000, 0.320000, 0.01];
+  }
