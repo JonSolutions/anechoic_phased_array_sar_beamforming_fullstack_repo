@@ -211,3 +211,5 @@ export class SphericalWaveProbeDeterministicSimulatorM14S1 {
     }
     return results;
   }
+}
+
