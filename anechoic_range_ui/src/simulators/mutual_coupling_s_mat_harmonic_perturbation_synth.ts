@@ -225,3 +225,4 @@ export class InverseSarRangeProfileDeterministicSimulatorM14S2 {
   private consecutiveFaults: number = 0;
   private processedFrames: number = 0;
   private activeRegime: SphericalWaveProbeOperationalRegime = "COLD_STANDBY";
+
