@@ -193,3 +193,20 @@ export class SphericalWaveProbeDeterministicSimulatorM14S1 {
   public generateSyntheticStream(steps: number = 24): SphericalWaveProbeEval[] {
     const results: SphericalWaveProbeEval[] = [];
     const baseEpoch = 1763510000000;
+    for (let k = 0; k < steps; k += 1) {
+      const phase = k * 0.39;
+      const pkt: SphericalWaveProbePacket = {
+        packetId: `ANECHOIC-${k + 1}`,
+        facilityNodeId: this.nodeId,
+        epochMs: baseEpoch + k * 25,
+        probe_corrected_gain_dbi: this.setpoint + Math.sin(phase) * this.tolerance * 0.8,
+        quiet_zone_ripple_db: this.setpoint * 0.22 + 1.0 + 0.04 * Math.cos(phase),
+        monostatic_rcs_dbsm: NOMINAL_SETPOINT_B_14 + Math.cos(phase) * 0.300000,
+        quadratic_phase_err_rad: 0.180000 * (1 + 0.002 * Math.sin(phase)),
+        harmonicDistortion: 0.02 + 0.008 * Math.abs(Math.sin(phase)),
+        ambientStressFactor: 1.0 + 0.03 * Math.abs(Math.cos(phase)),
+        redundantChannelHealthy: true,
+      };
+      results.push(this.stepFilter(pkt));
+    }
+    return results;
