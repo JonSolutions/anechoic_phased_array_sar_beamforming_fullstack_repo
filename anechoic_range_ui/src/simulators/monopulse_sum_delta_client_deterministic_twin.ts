@@ -186,3 +186,24 @@ export class PolarBackprojectorDeterministicSimulatorM13S1 {
     for (let i = 1; i < this.windowHistory.length; i += 1) {
       const d = this.windowHistory[i] - this.windowHistory[i - 1];
       acc += d * d;
+    }
+    return acc / (2 * (this.windowHistory.length - 1));
+  }
+
+  public generateSyntheticStream(steps: number = 24): PolarBackprojectorEval[] {
+    const results: PolarBackprojectorEval[] = [];
+    const baseEpoch = 1763510000000;
+    for (let k = 0; k < steps; k += 1) {
+      const phase = k * 0.39;
+      const pkt: PolarBackprojectorPacket = {
+        packetId: `ANECHOIC-${k + 1}`,
+        facilityNodeId: this.nodeId,
+        epochMs: baseEpoch + k * 25,
+        impulse_response_ipr_cm: this.setpoint + Math.sin(phase) * this.tolerance * 0.8,
+        peak_sidelobe_pslr_db: this.setpoint * 0.22 + 1.0 + 0.04 * Math.cos(phase),
+        angle_off_boresight_mrad: NOMINAL_SETPOINT_B_13 + Math.cos(phase) * 0.400000,
+        sfdr_spurious_free_db: 78.500000 * (1 + 0.002 * Math.sin(phase)),
+        harmonicDistortion: 0.02 + 0.008 * Math.abs(Math.sin(phase)),
+        ambientStressFactor: 1.0 + 0.03 * Math.abs(Math.cos(phase)),
+        redundantChannelHealthy: true,
+      };
