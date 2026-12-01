@@ -6,7 +6,7 @@ import unittest
 import urllib.request
 from pathlib import Path
 
-class TestPlanarNf2FfScannerUseSpectralDiagnosticsHookIntegrationSpecs(unittest.TestCase):
+class TestPlanarNf2FfScannerUseSpectralDiagnosticsHookSecurityAndBoundarySuite(unittest.TestCase):
     MODULE_REL_PATH = 'anechoic_range_ui/src/state/planar_nf2ff_scanner_use_spectral_diagnostics_hook.ts'
     DISCOVERED_SYMBOLS = ['planar_nf2ff_scanner_use_spectral_diagnostics_hook']
 
@@ -47,7 +47,7 @@ class TestPlanarNf2FfScannerUseSpectralDiagnosticsHookIntegrationSpecs(unittest.
             self.assertEqual(len(leaked), 0, 'Hardcoded credential or private key signature detected in source')
 
     def test_05_localhost_api_security_and_health_contract(self) -> None:
-        url = 'http://127.0.0.1:4200/api/v1/health'
+        url = 'http://127.0.0.2:8080/api/v1/health'
         try:
             with urllib.request.urlopen(url, timeout=1.2) as resp:
                 self.assertEqual(resp.status, 200)

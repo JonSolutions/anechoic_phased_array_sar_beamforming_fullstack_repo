@@ -39,3 +39,6 @@ export interface FloquetUnitCellArrayEval {
   readonly allanVariance: number;
   readonly activeRegime: FloquetUnitCellArrayOperationalRegime;
   readonly interlockTripped: boolean;
+}
+
+export const NOMINAL_SETPOINT_A_18: number = 58.000000;
