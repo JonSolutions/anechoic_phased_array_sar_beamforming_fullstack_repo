@@ -49,3 +49,6 @@ export const SECONDARY_LAW_COEFF_18: number = 2.48000000e+01;
 
 export class FloquetUnitCellArrayDeterministicSimulatorM18S1 {
   private readonly nodeId: string;
+  private readonly dtSec: number;
+  private readonly setpoint: number;
+  private readonly tolerance: number;
