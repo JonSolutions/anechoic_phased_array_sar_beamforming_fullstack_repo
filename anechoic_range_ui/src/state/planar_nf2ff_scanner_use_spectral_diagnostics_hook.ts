@@ -42,3 +42,8 @@ export interface FloquetUnitCellArrayEval {
 }
 
 export const NOMINAL_SETPOINT_A_18: number = 58.000000;
+export const NOMINAL_TOLERANCE_A_18: number = 0.500000;
+export const NOMINAL_SETPOINT_B_18: number = 128.000000;
+export const PRIMARY_LAW_COEFF_18: number = -1.32000000e+01;
+export const SECONDARY_LAW_COEFF_18: number = 2.48000000e+01;
+
