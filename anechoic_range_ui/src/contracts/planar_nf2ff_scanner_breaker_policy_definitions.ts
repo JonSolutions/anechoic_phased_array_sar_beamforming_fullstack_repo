@@ -869,3 +869,4 @@ export function evaluateFloquetUnitCellArraySensitivityProfileP19(
   };
 }
 
+export function evaluateDirectRfSubsamplingAdcSensitivityProfileP20(
