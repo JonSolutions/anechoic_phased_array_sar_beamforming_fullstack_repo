@@ -52,3 +52,4 @@ export class FloquetUnitCellArrayDeterministicSimulatorM18S1 {
   private readonly dtSec: number;
   private readonly setpoint: number;
   private readonly tolerance: number;
+  private stateX: [number, number, number, number];
