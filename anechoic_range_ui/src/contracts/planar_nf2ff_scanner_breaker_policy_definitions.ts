@@ -801,3 +801,7 @@ export function evaluateSphericalWaveProbeSensitivityProfileP15(
   };
 }
 
+export function evaluateOsCfarThresholdSensitivityProfileP16(
+  stateVal: number,
+  refVal: number,
+  stressFactor: number
