@@ -816,3 +816,4 @@ export function evaluateOsCfarThresholdSensitivityProfileP16(
     jacobianTrace: Number(jacobianTrace.toFixed(7)),
     stabilityMargin: Number(stabilityMargin.toFixed(7)),
   };
+}
