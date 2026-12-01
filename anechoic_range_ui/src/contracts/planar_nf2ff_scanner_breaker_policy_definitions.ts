@@ -817,3 +817,4 @@ export function evaluateOsCfarThresholdSensitivityProfileP16(
     stabilityMargin: Number(stabilityMargin.toFixed(7)),
   };
 }
+
