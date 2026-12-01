@@ -818,3 +818,7 @@ export function evaluateOsCfarThresholdSensitivityProfileP16(
   };
 }
 
+export function evaluateBaylissTaylorWeightingSensitivityProfileP17(
+  stateVal: number,
+  refVal: number,
+  stressFactor: number
