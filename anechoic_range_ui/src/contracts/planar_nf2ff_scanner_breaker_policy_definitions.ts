@@ -868,3 +868,4 @@ export function evaluateFloquetUnitCellArraySensitivityProfileP19(
     stabilityMargin: Number(stabilityMargin.toFixed(7)),
   };
 }
+
