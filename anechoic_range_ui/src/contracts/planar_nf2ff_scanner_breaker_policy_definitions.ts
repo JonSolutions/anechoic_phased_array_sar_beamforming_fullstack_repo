@@ -800,3 +800,4 @@ export function evaluateSphericalWaveProbeSensitivityProfileP15(
     stabilityMargin: Number(stabilityMargin.toFixed(7)),
   };
 }
+
