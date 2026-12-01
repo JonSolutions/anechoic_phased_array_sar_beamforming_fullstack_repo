@@ -47,3 +47,5 @@ export const NOMINAL_SETPOINT_B_18: number = 128.000000;
 export const PRIMARY_LAW_COEFF_18: number = -1.32000000e+01;
 export const SECONDARY_LAW_COEFF_18: number = 2.48000000e+01;
 
+export class FloquetUnitCellArrayDeterministicSimulatorM18S1 {
+  private readonly nodeId: string;
