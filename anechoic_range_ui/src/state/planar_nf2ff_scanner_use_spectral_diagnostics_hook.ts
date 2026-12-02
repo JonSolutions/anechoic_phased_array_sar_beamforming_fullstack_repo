@@ -66,3 +66,5 @@ export class FloquetUnitCellArrayDeterministicSimulatorM18S1 {
     this.setpoint = 58.000000;
     this.tolerance = 0.500000;
     this.stateX = [58.000000, 0.0, 8.700000, 1.0];
+    this.covDiag = [0.500000, 0.250000, 0.400000, 0.01];
+  }
