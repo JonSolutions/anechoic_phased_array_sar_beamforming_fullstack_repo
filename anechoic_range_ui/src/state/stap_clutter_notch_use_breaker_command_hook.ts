@@ -65,3 +65,12 @@ export class InverseSarRangeProfileDeterministicSimulatorM17S1 {
     this.dtSec = Math.max(dtSec, 1e-5);
     this.setpoint = -18.500000;
     this.tolerance = 0.300000;
+    this.stateX = [-18.500000, 0.0, -2.775000, 1.0];
+    this.covDiag = [0.300000, 0.150000, 0.240000, 0.01];
+  }
+
+  public validatePacket(pkt: InverseSarRangeProfilePacket): boolean {
+    if (pkt.epochMs <= 0) return false;
+    if (!Number.isFinite(pkt.monostatic_rcs_dbsm)) return false;
+    if (!Number.isFinite(pkt.cross_pol_isolation_db)) return false;
+    if (!Number.isFinite(pkt.quadratic_phase_err_rad)) return false;
