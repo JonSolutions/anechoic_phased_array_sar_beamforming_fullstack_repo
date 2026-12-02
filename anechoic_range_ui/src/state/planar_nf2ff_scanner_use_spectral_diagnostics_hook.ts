@@ -69,3 +69,5 @@ export class FloquetUnitCellArrayDeterministicSimulatorM18S1 {
     this.covDiag = [0.500000, 0.250000, 0.400000, 0.01];
   }
 
+  public validatePacket(pkt: FloquetUnitCellArrayPacket): boolean {
+    if (pkt.epochMs <= 0) return false;
