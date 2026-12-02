@@ -71,3 +71,4 @@ export class FloquetUnitCellArrayDeterministicSimulatorM18S1 {
 
   public validatePacket(pkt: FloquetUnitCellArrayPacket): boolean {
     if (pkt.epochMs <= 0) return false;
+    if (!Number.isFinite(pkt.scan_blindness_angle_deg)) return false;
