@@ -42,3 +42,4 @@ export interface BaylissTaylorWeightingEval {
 }
 
 export const NOMINAL_SETPOINT_A_16: number = -34.000000;
+export const NOMINAL_TOLERANCE_A_16: number = 0.400000;
