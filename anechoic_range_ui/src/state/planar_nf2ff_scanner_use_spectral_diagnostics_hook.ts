@@ -74,3 +74,4 @@ export class FloquetUnitCellArrayDeterministicSimulatorM18S1 {
     if (!Number.isFinite(pkt.scan_blindness_angle_deg)) return false;
     if (!Number.isFinite(pkt.element_efficiency_pct)) return false;
     if (!Number.isFinite(pkt.migration_cell_frac)) return false;
+    if (!Number.isFinite(pkt.sinr_improvement_db)) return false;
