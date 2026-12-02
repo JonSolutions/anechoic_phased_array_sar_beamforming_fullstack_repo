@@ -36,3 +36,9 @@ export interface BaylissTaylorWeightingEval {
   readonly mahalanobisDistance: number;
   readonly helmholtzEnergy: number;
   readonly controlActuationEffort: number;
+  readonly allanVariance: number;
+  readonly activeRegime: BaylissTaylorWeightingOperationalRegime;
+  readonly interlockTripped: boolean;
+}
+
+export const NOMINAL_SETPOINT_A_16: number = -34.000000;
