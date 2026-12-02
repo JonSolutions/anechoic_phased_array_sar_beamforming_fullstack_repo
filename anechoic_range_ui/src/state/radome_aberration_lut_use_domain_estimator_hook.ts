@@ -46,3 +46,10 @@ export const NOMINAL_TOLERANCE_A_16: number = 0.400000;
 export const NOMINAL_SETPOINT_B_16: number = 78.500000;
 export const PRIMARY_LAW_COEFF_16: number = 2.48000000e+01;
 export const SECONDARY_LAW_COEFF_16: number = -1.32000000e+01;
+
+export class BaylissTaylorWeightingDeterministicSimulatorM16S1 {
+  private readonly nodeId: string;
+  private readonly dtSec: number;
+  private readonly setpoint: number;
+  private readonly tolerance: number;
+  private stateX: [number, number, number, number];
