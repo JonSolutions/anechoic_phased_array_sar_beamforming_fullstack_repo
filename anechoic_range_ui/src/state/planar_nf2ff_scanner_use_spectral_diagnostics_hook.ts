@@ -57,3 +57,4 @@ export class FloquetUnitCellArrayDeterministicSimulatorM18S1 {
   private readonly windowHistory: number[] = [];
   private readonly innovationHistory: number[] = [];
   private consecutiveFaults: number = 0;
+  private processedFrames: number = 0;
