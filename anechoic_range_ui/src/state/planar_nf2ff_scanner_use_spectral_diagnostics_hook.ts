@@ -75,3 +75,6 @@ export class FloquetUnitCellArrayDeterministicSimulatorM18S1 {
     if (!Number.isFinite(pkt.element_efficiency_pct)) return false;
     if (!Number.isFinite(pkt.migration_cell_frac)) return false;
     if (!Number.isFinite(pkt.sinr_improvement_db)) return false;
+    if (pkt.harmonicDistortion < 0 || pkt.harmonicDistortion > 1) return false;
+    return pkt.ambientStressFactor > 0;
+  }
