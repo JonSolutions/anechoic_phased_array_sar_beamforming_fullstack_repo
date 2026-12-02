@@ -44,3 +44,10 @@ export interface InverseSarRangeProfileEval {
 export const NOMINAL_SETPOINT_A_17: number = -18.500000;
 export const NOMINAL_TOLERANCE_A_17: number = 0.300000;
 export const NOMINAL_SETPOINT_B_17: number = 0.180000;
+export const PRIMARY_LAW_COEFF_17: number = 3.84000000e+01;
+export const SECONDARY_LAW_COEFF_17: number = 4.25000000e+01;
+
+export class InverseSarRangeProfileDeterministicSimulatorM17S1 {
+  private readonly nodeId: string;
+  private readonly dtSec: number;
+  private readonly setpoint: number;
