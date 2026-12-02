@@ -58,3 +58,11 @@ export class FloquetUnitCellArrayDeterministicSimulatorM18S1 {
   private readonly innovationHistory: number[] = [];
   private consecutiveFaults: number = 0;
   private processedFrames: number = 0;
+  private activeRegime: FloquetUnitCellArrayOperationalRegime = "COLD_STANDBY";
+
+  constructor(nodeId: string, dtSec: number = 0.005) {
+    this.nodeId = nodeId;
+    this.dtSec = Math.max(dtSec, 1e-5);
+    this.setpoint = 58.000000;
+    this.tolerance = 0.500000;
+    this.stateX = [58.000000, 0.0, 8.700000, 1.0];
