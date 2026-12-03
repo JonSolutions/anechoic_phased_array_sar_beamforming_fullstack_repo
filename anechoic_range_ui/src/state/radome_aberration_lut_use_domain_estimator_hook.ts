@@ -77,3 +77,4 @@ export class BaylissTaylorWeightingDeterministicSimulatorM16S1 {
     if (!Number.isFinite(pkt.boresight_error_slope)) return false;
     if (pkt.harmonicDistortion < 0 || pkt.harmonicDistortion > 1) return false;
     return pkt.ambientStressFactor > 0;
+  }
