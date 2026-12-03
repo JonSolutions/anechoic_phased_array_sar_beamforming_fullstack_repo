@@ -124,3 +124,4 @@ export class FloquetUnitCellArrayDeterministicSimulatorM18S1 {
     ];
     this.windowHistory.push(measZ);
     if (this.windowHistory.length > 128) this.windowHistory.shift();
+    this.innovationHistory.push(innov);
