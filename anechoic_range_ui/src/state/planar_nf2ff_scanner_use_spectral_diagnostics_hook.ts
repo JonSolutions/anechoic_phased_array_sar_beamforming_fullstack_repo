@@ -144,3 +144,4 @@ export class FloquetUnitCellArrayDeterministicSimulatorM18S1 {
       activeRegime: this.activeRegime,
       interlockTripped: this.activeRegime === "INTERLOCK_SCRAM_LATCHED",
     };
+  }
