@@ -78,3 +78,6 @@ export class BaylissTaylorWeightingDeterministicSimulatorM16S1 {
     if (pkt.harmonicDistortion < 0 || pkt.harmonicDistortion > 1) return false;
     return pkt.ambientStressFactor > 0;
   }
+
+  public stepFilter(pkt: BaylissTaylorWeightingPacket): BaylissTaylorWeightingEval {
+    this.processedFrames += 1;
