@@ -159,3 +159,4 @@ export class FloquetUnitCellArrayDeterministicSimulatorM18S1 {
       this.activeRegime = "CLOSED_LOOP_NOMINAL";
     }
   }
+
