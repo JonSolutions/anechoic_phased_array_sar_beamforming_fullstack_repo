@@ -156,3 +156,4 @@ export class FloquetUnitCellArrayDeterministicSimulatorM18S1 {
       this.activeRegime = "HIGH_GRADIENT_DAMPING";
     } else {
       this.consecutiveFaults = 0;
+      this.activeRegime = "CLOSED_LOOP_NOMINAL";
