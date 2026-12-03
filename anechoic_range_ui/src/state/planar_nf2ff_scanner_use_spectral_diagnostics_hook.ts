@@ -160,3 +160,5 @@ export class FloquetUnitCellArrayDeterministicSimulatorM18S1 {
     }
   }
 
+  public computeHelmholtzEnergy(pkt: FloquetUnitCellArrayPacket): number {
+    const p = pkt.scan_blindness_angle_deg;
