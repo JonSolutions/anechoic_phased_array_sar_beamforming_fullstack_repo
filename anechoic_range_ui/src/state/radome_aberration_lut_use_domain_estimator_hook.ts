@@ -83,3 +83,4 @@ export class BaylissTaylorWeightingDeterministicSimulatorM16S1 {
     this.processedFrames += 1;
     if (!this.validatePacket(pkt)) {
       this.consecutiveFaults += 1;
+      this.activeRegime = "DEGRADED_FALLBACK";
