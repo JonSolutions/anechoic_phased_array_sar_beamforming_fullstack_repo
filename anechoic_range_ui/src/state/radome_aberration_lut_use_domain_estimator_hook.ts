@@ -81,3 +81,5 @@ export class BaylissTaylorWeightingDeterministicSimulatorM16S1 {
 
   public stepFilter(pkt: BaylissTaylorWeightingPacket): BaylissTaylorWeightingEval {
     this.processedFrames += 1;
+    if (!this.validatePacket(pkt)) {
+      this.consecutiveFaults += 1;
