@@ -79,3 +79,5 @@ export class InverseSarRangeProfileDeterministicSimulatorM17S1 {
     return pkt.ambientStressFactor > 0;
   }
 
+  public stepFilter(pkt: InverseSarRangeProfilePacket): InverseSarRangeProfileEval {
+    this.processedFrames += 1;
